@@ -6,7 +6,7 @@ The new "Sound" section providing a audio preview for each channel.
 
 Video stages:
 
-1. [Generating video[(https://imgur.com/IphTvDP)
+1. [Generating video](https://imgur.com/IphTvDP)
 2. [Ready for review](https://imgur.com/XIz5m4y)
 3. [Processing](https://imgur.com/gIiIuMg)
 4. [Published](https://imgur.com/BvtWBeQ)
