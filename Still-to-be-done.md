@@ -1,6 +1,6 @@
 - [ ] Thank you page for the "no sound" case 1. Publish the video anyway
 - [ ] Thank you page for the "no sound" case 2. Don't publish the video
-- [ ] Specify all required options for the "Thank you - video not ok" page (e.g. what do we say when we get an a/v out of sync report?)
+- [ ] Specify all required options for the "Thank you - video not ok" page (e.g. what do we say when we get an a/v out of sync report? Or when the user checks the "The start of the talk is not in this video" option?)
 - [ ] Email 1. video ready for review
 - [ ] Email 2. video ready for review after reset
 - [ ] Email 3. video published
