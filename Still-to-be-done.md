@@ -1,0 +1,7 @@
+- [ ] Thank you page for the "no sound" case 1. Publish the video anyway
+- [ ] Thank you page for the "no sound" case 2. Don't publish the video
+- [ ] Email 1. video ready for review
+- [ ] Email 2. video ready for review after reset
+- [ ] Email 3. video published
+- [ ] Send emails for recruiting testing volunteers
+- [ ] Prepare testing prototype 
