@@ -19,7 +19,7 @@ Volunteers were asked to review a FOSDEM video. The 3 FOSDEM speakers reviewed t
 
 4 of the 5 volunteers successfully submitted a video review using the new interface. They included the 3 FOSDEM speakers. Familiarity with the video to review seemed to impact how quickly and how easily volunteers were able to submit the review. This, and lack of sufficient briefing, might have contributed to the outcome of the task in the case of the 5th volunteer.
 
-We have created a [https://github.com/belenbarrospena/sreview_design/blob/master/user_feedback/user_feedback.pdf](summary of the main observations gathered from the feedback sessions), grouped in themes.
+We have put together a [summary of the main observations gathered from the feedback sessions][https://github.com/belenbarrospena/sreview_design/blob/master/user_feedback/user_feedback.pdf], grouped in themes.
 
 
 
