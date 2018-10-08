@@ -47,7 +47,7 @@ The above is on top of the additional changes listed in our [Still to be done](h
 
 ## Comments / feedback
 
-If you have 
+If you have any comments on the above, please [open an issue](https://github.com/belenbarrospena/sreview_design/issues) or contact me by email on belenbarrospena at gmail dot com
 
 
 
