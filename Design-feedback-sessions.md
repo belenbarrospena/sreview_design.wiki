@@ -21,6 +21,34 @@ Volunteers were asked to review a FOSDEM video. The 3 FOSDEM speakers reviewed t
 
 We have put together a [summary of the main observations gathered from the feedback sessions](https://github.com/belenbarrospena/sreview_design/blob/master/user_feedback/user_feedback.pdf), grouped in themes.
 
+## Suggested design changes
+
+Based on the outcome of the feedback sessions, I would recommend the following changes to [the design](https://github.com/belenbarrospena/sreview_design/wiki/Design-iteration-4):
+
+1. Provide only 2 answers to the main question ("How is this video"): "Perfect! Please release it to the world" and "The video has problems". The text area in the existing "Other brokenness" section will become part of the form displayed when you select the second answer ("The video has problems"). The feedback sessions illustrated that videos can have non-standard problems (e.g. partially missing audio, jittery speaker video feed) and standard problems (such us incorrect starting and end time) at the same time. Users would like to report all problems within a single review, so the mutually exclusive approach between standard and non-standard problems does no fit users's understanding of the task. 
+
+2. Remove the video states ("Generating video", "Review video", "Processing video" and "Video published"). It seems likely that users will only ever encounter state 2 ("Review video"), and therefore presenting all other states contributes little to the completion of the review task. Pages for the other 3 video states:
+
+* [Generating video](https://belenbarrospena.github.io/sreview_design/generating_video.html)
+* [Processing](https://belenbarrospena.github.io/sreview_design/processing.html)
+* and [Published](https://belenbarrospena.github.io/sreview_design/published.html)
+
+should be understandable without the steps also
+
+3. Replace the html video tag with a video player that supports keyboard navigation, which is good for accessibility and handy for keyboard savvy people (of which I am sure there are many between FOSDEM speakers). The [Kaltura player](https://github.com/kaltura/kaltura-player-js) could be an option.
+
+4. Increase the body font size to 16px.
+
+5. Change the thank you messages so that they show the sentence about the email at the beginning. Add something (green tick or similar) to visually communicate success.
+
+6. Add some additional information to the audio channels that explains how each one is recorded.
+
+The above is on top of the additional changes listed in our [Still to be done](https://github.com/belenbarrospena/sreview_design/wiki/Still-to-be-done) list.
+
+## Comments / feedback
+
+If you have 
+
 
 
 
