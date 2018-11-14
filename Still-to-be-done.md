@@ -4,8 +4,8 @@
 - [ ] Email 1. video ready for review
 - [ ] Email 2. video ready for review after reset
 - [ ] Email 3. video published
-- [ ] Send emails for recruiting testing volunteers
-- [ ] Prepare testing prototype 
+- [x] Send emails for recruiting testing volunteers
+- [x] Prepare testing prototype 
 - [ ] Add an explanation of what the "right time" means. This is Wouter's proposed copy:
 
 For the start time:
